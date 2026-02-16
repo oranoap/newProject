@@ -1,0 +1,951 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Insurance for Dentists book series - Comprehensive guides on malpractice coverage and risk management written specifically for dental professionals.">
+<title>Book Series | Insurance by Dentists</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root {
+    --brand-navy: #050d1f;
+    --brand-navy-light: #0a1628;
+    --brand-blue: #0061e4;
+    --brand-blue-light: #4d98ff;
+    --brand-gold: #c9a227;
+    --brand-gold-light: #e8c547;
+    --text-light: #ffffff;
+    --text-muted: rgba(255, 255, 255, 0.7);
+    --text-subtle: rgba(255, 255, 255, 0.5);
+    --serif: 'Cormorant Garamond', Georgia, serif;
+    --sans: 'DM Sans', -apple-system, sans-serif;
+}
+
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    html {
+        scroll-behavior: smooth;
+    }
+
+    body {
+        font-family: var(--sans);
+        background-color: var(--brand-navy);
+        color: var(--text-muted);
+        line-height: 1.6;
+        min-height: 100vh;
+        overflow-x: hidden;
+    }
+
+    /* Background texture */
+    body::before {
+        content: '';
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background:
+            radial-gradient(ellipse 80% 50% at 20% 30%, rgba(0, 97, 228, 0.08) 0%, transparent 50%),
+            radial-gradient(ellipse 60% 40% at 80% 70%, rgba(201, 162, 39, 0.05) 0%, transparent 50%);
+        pointer-events: none;
+        z-index: 1;
+    }
+
+    /* Background Lines */
+    .background-lines {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        z-index: 1;
+        pointer-events: none;
+        opacity: 0.3;
+    }
+
+    .background-lines img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+
+    /* ========================================
+       HERO SECTION
+    ======================================== */
+    .hero {
+        position: relative;
+        min-height: 70vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 140px 8% 100px;
+        z-index: 10;
+        overflow: hidden;
+    }
+
+    .hero::before {
+        content: '';
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        width: 100%;
+        height: 200px;
+        background: linear-gradient(to bottom, transparent, var(--brand-navy));
+        z-index: 2;
+        pointer-events: none;
+    }
+
+    .hero-content {
+        max-width: 900px;
+        text-align: center;
+        position: relative;
+        z-index: 10;
+    }
+
+    .hero-badge {
+        display: inline-flex;
+        align-items: center;
+        gap: 12px;
+        background: rgba(201, 162, 39, 0.1);
+        border: 1px solid rgba(201, 162, 39, 0.3);
+        padding: 10px 24px;
+        border-radius: 50px;
+        margin-bottom: 32px;
+        opacity: 0;
+        transform: translateY(20px);
+        animation: fadeUp 0.8s ease 0.2s forwards;
+    }
+
+    .hero-badge span {
+        font-size: 0.75rem;
+        font-weight: 600;
+        letter-spacing: 3px;
+        text-transform: uppercase;
+        color: var(--brand-gold);
+    }
+
+    .hero-title {
+        font-family: var(--serif);
+        font-size: clamp(3rem, 8vw, 5.5rem);
+        font-weight: 400;
+        line-height: 1.1;
+        color: #fff;
+        margin-bottom: 24px;
+        opacity: 0;
+        transform: translateY(30px);
+        animation: fadeUp 1s ease 0.4s forwards;
+    }
+
+    .hero-title em {
+        font-style: italic;
+        color: var(--brand-gold);
+    }
+
+    .hero-subtitle {
+        font-family: var(--serif);
+        font-size: clamp(1.2rem, 2.5vw, 1.5rem);
+        font-weight: 400;
+        font-style: italic;
+        color: var(--text-muted);
+        max-width: 650px;
+        margin: 0 auto 40px;
+        line-height: 1.7;
+        opacity: 0;
+        transform: translateY(20px);
+        animation: fadeUp 1s ease 0.6s forwards;
+    }
+
+    .hero-divider {
+        width: 80px;
+        height: 2px;
+        background: linear-gradient(90deg, transparent, var(--brand-gold), transparent);
+        margin: 0 auto;
+        opacity: 0;
+        animation: fadeIn 1s ease 0.8s forwards;
+    }
+
+    @keyframes fadeUp {
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+
+    @keyframes fadeIn {
+        to { opacity: 1; }
+    }
+
+    /* ========================================
+       BOOKS SECTION
+    ======================================== */
+    .books-section {
+        position: relative;
+        padding: 80px 8% 120px;
+        z-index: 10;
+    }
+
+    .books-container {
+        max-width: 1400px;
+        margin: 0 auto;
+    }
+
+    /* Single Book Display */
+    .book-showcase {
+        display: grid;
+        grid-template-columns: 400px 1fr;
+        gap: 80px;
+        align-items: center;
+        margin-bottom: 140px;
+        opacity: 0;
+        transform: translateY(40px);
+        transition: all 1s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .book-showcase.active {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+    .book-showcase:nth-child(even) {
+        grid-template-columns: 1fr 400px;
+    }
+
+    .book-showcase:nth-child(even) .book-visual {
+        order: 2;
+    }
+
+    .book-showcase:nth-child(even) .book-details {
+        order: 1;
+        text-align: right;
+    }
+
+    .book-showcase:nth-child(even) .book-meta {
+        justify-content: flex-end;
+    }
+
+    .book-showcase:nth-child(even) .book-features {
+        align-items: flex-end;
+    }
+
+    .book-showcase:last-child {
+        margin-bottom: 0;
+    }
+
+    /* Book Visual */
+    .book-visual {
+        position: relative;
+    }
+
+    .book-image-wrapper {
+        position: relative;
+        perspective: 1500px;
+    }
+
+    .book-image-container {
+        position: relative;
+        transform-style: preserve-3d;
+        transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .book-image-wrapper:hover .book-image-container {
+        transform: rotateY(-8deg) rotateX(2deg);
+    }
+
+    .book-image {
+        width: 100%;
+        max-width: 380px;
+        height: auto;
+        border-radius: 8px;
+        box-shadow:
+            0 30px 60px rgba(0, 0, 0, 0.4),
+            0 10px 20px rgba(0, 0, 0, 0.3),
+            -20px 20px 40px rgba(0, 0, 0, 0.2);
+        transition: box-shadow 0.6s ease;
+    }
+
+    .book-image-wrapper:hover .book-image {
+        box-shadow:
+            0 40px 80px rgba(0, 0, 0, 0.5),
+            0 15px 30px rgba(0, 0, 0, 0.4),
+            -30px 30px 60px rgba(0, 0, 0, 0.3);
+    }
+
+    /* Book spine effect */
+    .book-image-container::before {
+        content: '';
+        position: absolute;
+        left: 0;
+        top: 5%;
+        width: 20px;
+        height: 90%;
+        background: linear-gradient(90deg,
+            rgba(0, 0, 0, 0.4) 0%,
+            rgba(0, 0, 0, 0.1) 50%,
+            transparent 100%);
+        transform: translateX(-100%);
+        border-radius: 4px 0 0 4px;
+        pointer-events: none;
+    }
+
+    /* Glow effect */
+    .book-glow {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        width: 120%;
+        height: 120%;
+        background: radial-gradient(ellipse, rgba(201, 162, 39, 0.15) 0%, transparent 60%);
+        filter: blur(40px);
+        z-index: -1;
+        opacity: 0;
+        transition: opacity 0.6s ease;
+    }
+
+    .book-image-wrapper:hover .book-glow {
+        opacity: 1;
+    }
+
+    /* Book number badge */
+    .book-number {
+        position: absolute;
+        top: -20px;
+        right: -20px;
+        width: 70px;
+        height: 70px;
+        background: linear-gradient(135deg, var(--brand-gold), var(--brand-gold-light));
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-family: var(--serif);
+        font-size: 1.5rem;
+        font-weight: 600;
+        color: var(--brand-navy);
+        box-shadow: 0 10px 30px rgba(201, 162, 39, 0.4);
+        z-index: 10;
+    }
+
+    /* Book Details */
+    .book-details {
+        padding: 20px 0;
+    }
+
+    .book-series-tag {
+        font-size: 0.7rem;
+        font-weight: 700;
+        letter-spacing: 4px;
+        text-transform: uppercase;
+        color: var(--brand-blue-light);
+        margin-bottom: 16px;
+    }
+
+    .book-title {
+        font-family: var(--serif);
+        font-size: clamp(2rem, 4vw, 3rem);
+        font-weight: 500;
+        color: #fff;
+        line-height: 1.2;
+        margin-bottom: 8px;
+    }
+
+    .book-subtitle {
+        font-family: var(--serif);
+        font-size: clamp(1.1rem, 2vw, 1.4rem);
+        font-style: italic;
+        color: var(--brand-gold);
+        margin-bottom: 24px;
+    }
+
+    .book-description {
+        font-size: 1.05rem;
+        line-height: 1.8;
+        color: var(--text-muted);
+        margin-bottom: 32px;
+        max-width: 520px;
+    }
+
+    .book-showcase:nth-child(even) .book-description {
+        margin-left: auto;
+    }
+
+    .book-meta {
+        display: flex;
+        gap: 32px;
+        margin-bottom: 32px;
+    }
+
+    .meta-item {
+        display: flex;
+        flex-direction: column;
+        gap: 4px;
+    }
+
+    .meta-label {
+        font-size: 0.7rem;
+        font-weight: 600;
+        letter-spacing: 2px;
+        text-transform: uppercase;
+        color: var(--text-subtle);
+    }
+
+    .meta-value {
+        font-family: var(--serif);
+        font-size: 1.1rem;
+        color: #fff;
+    }
+
+    .book-features {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+        margin-bottom: 40px;
+    }
+
+    .feature-item {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        font-size: 0.95rem;
+        color: var(--text-muted);
+    }
+
+    .book-showcase:nth-child(even) .feature-item {
+        flex-direction: row-reverse;
+    }
+
+    .feature-icon {
+        width: 20px;
+        height: 20px;
+        color: var(--brand-gold);
+        flex-shrink: 0;
+    }
+
+    .book-cta {
+        display: inline-flex;
+        align-items: center;
+        gap: 12px;
+        background: linear-gradient(135deg, var(--brand-blue), #0052cc);
+        color: #fff;
+        padding: 18px 36px;
+        border-radius: 6px;
+        text-decoration: none;
+        font-weight: 600;
+        font-size: 0.95rem;
+        letter-spacing: 0.5px;
+        transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+        box-shadow: 0 4px 20px rgba(0, 97, 228, 0.3);
+    }
+
+    .book-cta:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 8px 30px rgba(0, 97, 228, 0.4);
+    }
+
+    .book-cta svg {
+        width: 18px;
+        height: 18px;
+        transition: transform 0.3s ease;
+    }
+
+    .book-cta:hover svg {
+        transform: translateX(4px);
+    }
+
+    /* Divider between books */
+    .books-divider {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 24px;
+        margin: 100px 0;
+        opacity: 0;
+        transition: opacity 0.8s ease;
+    }
+
+    .books-divider.active {
+        opacity: 1;
+    }
+
+    .divider-line {
+        width: 120px;
+        height: 1px;
+        background: linear-gradient(90deg, transparent, rgba(201, 162, 39, 0.4), transparent);
+    }
+
+    .divider-icon {
+        width: 40px;
+        height: 40px;
+        border: 1px solid rgba(201, 162, 39, 0.3);
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: var(--brand-gold);
+    }
+
+    .divider-icon svg {
+        width: 18px;
+        height: 18px;
+    }
+
+    /* ========================================
+       CTA SECTION
+    ======================================== */
+    .cta-section {
+        position: relative;
+        padding: 100px 8%;
+        z-index: 10;
+    }
+
+    .cta-container {
+        max-width: 700px;
+        margin: 0 auto;
+        text-align: center;
+        padding: 60px;
+        background: rgba(10, 22, 40, 0.6);
+        border: 1px solid rgba(0, 97, 228, 0.2);
+        border-radius: 20px;
+        backdrop-filter: blur(20px);
+        opacity: 0;
+        transform: translateY(30px);
+        transition: all 0.8s ease;
+    }
+
+    .cta-container.active {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+    .cta-title {
+        font-family: var(--serif);
+        font-size: clamp(1.8rem, 4vw, 2.5rem);
+        font-weight: 400;
+        color: #fff;
+        margin-bottom: 16px;
+    }
+
+    .cta-text {
+        font-size: 1.05rem;
+        color: var(--text-muted);
+        margin-bottom: 32px;
+        line-height: 1.7;
+    }
+
+    .cta-buttons {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 16px;
+    }
+
+    .btn-primary {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        background: linear-gradient(135deg, var(--brand-blue), #0052cc);
+        color: #fff;
+        padding: 16px 32px;
+        border-radius: 6px;
+        text-decoration: none;
+        font-weight: 600;
+        font-size: 0.95rem;
+        transition: all 0.4s ease;
+        box-shadow: 0 4px 20px rgba(0, 97, 228, 0.3);
+    }
+
+    .btn-primary:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 8px 30px rgba(0, 97, 228, 0.4);
+    }
+
+    .btn-secondary {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        background: transparent;
+        color: #fff;
+        padding: 16px 32px;
+        border-radius: 6px;
+        border: 1px solid rgba(255, 255, 255, 0.2);
+        text-decoration: none;
+        font-weight: 600;
+        font-size: 0.95rem;
+        transition: all 0.4s ease;
+    }
+
+    .btn-secondary:hover {
+        background: rgba(255, 255, 255, 0.05);
+        border-color: rgba(255, 255, 255, 0.4);
+    }
+
+    /* ========================================
+       RESPONSIVE
+    ======================================== */
+    @media (max-width: 1024px) {
+        .book-showcase {
+            grid-template-columns: 1fr;
+            gap: 50px;
+            text-align: center;
+        }
+
+        .book-showcase:nth-child(even) {
+            grid-template-columns: 1fr;
+        }
+
+        .book-showcase:nth-child(even) .book-visual,
+        .book-showcase:nth-child(even) .book-details {
+            order: unset;
+        }
+
+        .book-showcase:nth-child(even) .book-details {
+            text-align: center;
+        }
+
+        .book-showcase:nth-child(even) .book-meta {
+            justify-content: center;
+        }
+
+        .book-showcase:nth-child(even) .book-features {
+            align-items: center;
+        }
+
+        .book-showcase:nth-child(even) .book-description {
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .book-showcase:nth-child(even) .feature-item {
+            flex-direction: row;
+        }
+
+        .book-visual {
+            display: flex;
+            justify-content: center;
+        }
+
+        .book-image {
+            max-width: 320px;
+        }
+
+        .book-description {
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .book-meta {
+            justify-content: center;
+        }
+
+        .book-features {
+            align-items: center;
+        }
+    }
+
+    @media (max-width: 768px) {
+        .hero {
+            padding: 120px 6% 80px;
+            min-height: 60vh;
+        }
+
+        .books-section {
+            padding: 60px 6% 100px;
+        }
+
+        .book-showcase {
+            margin-bottom: 100px;
+        }
+
+        .book-image {
+            max-width: 280px;
+        }
+
+        .book-number {
+            width: 55px;
+            height: 55px;
+            font-size: 1.2rem;
+            top: -15px;
+            right: -10px;
+        }
+
+        .book-meta {
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .books-divider {
+            margin: 60px 0;
+        }
+
+        .author-section {
+            padding: 80px 6%;
+        }
+
+        .cta-container {
+            padding: 40px 24px;
+        }
+
+        .cta-buttons {
+            flex-direction: column;
+        }
+
+        .btn-primary,
+        .btn-secondary {
+            width: 100%;
+            justify-content: center;
+        }
+    }
+
+    @media (max-width: 480px) {
+        .book-image {
+            max-width: 240px;
+        }
+
+        .book-features {
+            align-items: flex-start;
+            text-align: left;
+        }
+
+        .book-showcase:nth-child(even) .book-features {
+            align-items: flex-start;
+        }
+    }
+
+    /* Accessibility */
+    @media (prefers-reduced-motion: reduce) {
+        *,
+        *::before,
+        *::after {
+            animation-duration: 0.01ms !important;
+            transition-duration: 0.01ms !important;
+        }
+    }
+
+    a:focus-visible {
+        outline: 3px solid var(--brand-blue-light);
+        outline-offset: 3px;
+    }
+</style>
+</head>
+<body>
+
+<!-- Background Lines -->
+<div class="background-lines" aria-hidden="true">
+    <img src="https://insurancebydentists.com/wp-content/uploads/2025/12/background-lines.svg" alt="">
+</div>
+
+<!-- Hero Section -->
+<section class="hero">
+    <div class="hero-content">
+        <div class="hero-badge">
+            <span>The Definitive Resource</span>
+        </div>
+
+        <h1 class="hero-title">Insurance for <em>Dentists</em></h1>
+
+        <p class="hero-subtitle">
+            A comprehensive book series written specifically for dental professionals, covering everything from malpractice protection to practice risk management.
+        </p>
+
+        <div class="hero-divider"></div>
+    </div>
+</section>
+
+<!-- Books Section -->
+<section class="books-section">
+    <div class="books-container">
+
+        <!-- Book 1: Malpractice -->
+        <div class="book-showcase" id="book1">
+            <div class="book-visual">
+                <div class="book-image-wrapper">
+                    <div class="book-image-container">
+                        <img src="https://insurancebydentists.com/wp-content/uploads/2025/12/front-2-scaled.jpg" alt="Malpractice Insurance for Dentists Book Cover" class="book-image">
+                        <div class="book-number">01</div>
+                    </div>
+                    <div class="book-glow"></div>
+                </div>
+            </div>
+
+            <div class="book-details">
+                <div class="book-series-tag">Volume One</div>
+                <h2 class="book-title">Malpractice Insurance</h2>
+                <p class="book-subtitle">Understanding Your Coverage</p>
+
+                <p class="book-description">
+                    The definitive guide to understanding dental malpractice insurance. Learn how to evaluate policies, understand coverage limits, and protect your practice from the claims that matter most.
+                </p>
+
+                <div class="book-meta">
+                    <div class="meta-item">
+                        <span class="meta-label">Author</span>
+                        <span class="meta-value">Oran Pearson</span>
+                    </div>
+                    <div class="meta-item">
+                        <span class="meta-label">Pages</span>
+                        <span class="meta-value">297</span>
+                    </div>
+                    <div class="meta-item">
+                        <span class="meta-label">Format</span>
+                        <span class="meta-value">Hardback</span>
+                    </div>
+                </div>
+
+                <div class="book-features">
+                    <div class="feature-item">
+                        <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polyline points="20 6 9 17 4 12"/>
+                        </svg>
+                        <span>Claims-made vs. occurrence policies explained</span>
+                    </div>
+                    <div class="feature-item">
+                        <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polyline points="20 6 9 17 4 12"/>
+                        </svg>
+                        <span>Real case studies from dental practices</span>
+                    </div>
+                    <div class="feature-item">
+                        <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polyline points="20 6 9 17 4 12"/>
+                        </svg>
+                        <span>Coverage gap identification checklist</span>
+                    </div>
+                </div>
+
+                <a href="https://a.co/d/0anLorlH" class="book-cta" target="_blank" rel="noopener">
+                    Order on Amazon
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M5 12h14M12 5l7 7-7 7"/>
+                    </svg>
+                </a>
+            </div>
+        </div>
+
+        <!-- Divider -->
+        <div class="books-divider">
+            <div class="divider-line"></div>
+            <div class="divider-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                    <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/>
+                    <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/>
+                </svg>
+            </div>
+            <div class="divider-line"></div>
+        </div>
+
+        <!-- Book 2: Risk Management -->
+        <div class="book-showcase" id="book2">
+            <div class="book-visual">
+                <div class="book-image-wrapper">
+                    <div class="book-image-container">
+                        <img src="https://insurancebydentists.com/wp-content/uploads/2026/02/Front-Cover-8.5x11-1-scaled.jpg" alt="Risk Management for Dentists Book Cover" class="book-image">
+                        <div class="book-number">02</div>
+                    </div>
+                    <div class="book-glow"></div>
+                </div>
+            </div>
+
+            <div class="book-details">
+                <div class="book-series-tag">Volume Two</div>
+                <h2 class="book-title">Risk Management</h2>
+                <p class="book-subtitle">Protecting Your Practice</p>
+
+                <p class="book-description">
+                    Go beyond insurance with proven risk management strategies. This comprehensive guide helps you identify vulnerabilities, implement protective systems, and create a culture of safety in your practice.
+                </p>
+
+                <div class="book-meta">
+                    <div class="meta-item">
+                        <span class="meta-label">Author</span>
+                        <span class="meta-value">Oran Pearson</span>
+                    </div>
+                    <div class="meta-item">
+                        <span class="meta-label">Pages</span>
+                        <span class="meta-value">154</span>
+                    </div>
+                    <div class="meta-item">
+                        <span class="meta-label">Format</span>
+                        <span class="meta-value">Hardback</span>
+                    </div>
+                </div>
+
+                <div class="book-features">
+                    <div class="feature-item">
+                        <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polyline points="20 6 9 17 4 12"/>
+                        </svg>
+                        <span>Documentation best practices</span>
+                    </div>
+                    <div class="feature-item">
+                        <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polyline points="20 6 9 17 4 12"/>
+                        </svg>
+                        <span>Patient communication protocols</span>
+                    </div>
+                    <div class="feature-item">
+                        <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polyline points="20 6 9 17 4 12"/>
+                        </svg>
+                        <span>Staff training frameworks</span>
+                    </div>
+                </div>
+
+                <a href="https://a.co/d/07EQtApj" class="book-cta" target="_blank" rel="noopener">
+                    Order on Amazon
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M5 12h14M12 5l7 7-7 7"/>
+                    </svg>
+                </a>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- CTA Section -->
+<section class="cta-section">
+    <div class="cta-container">
+        <h2 class="cta-title">Ready to Protect Your Practice?</h2>
+        <p class="cta-text">
+            Get personalized coverage recommendations from specialists who understand dental practices inside and out.
+        </p>
+        <div class="cta-buttons">
+            <a href="https://insurancebydentists.com/contact/" class="btn-primary">
+                Schedule a Consultation
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M5 12h14M12 5l7 7-7 7"/>
+                </svg>
+            </a>
+            <a href="https://insurancebydentists.com/" class="btn-secondary">
+                Learn More About Us
+            </a>
+        </div>
+    </div>
+</section>
+
+<script>
+    // Scroll reveal animation
+    function revealOnScroll() {
+        const elements = document.querySelectorAll('.book-showcase, .books-divider, .cta-container');
+
+        elements.forEach(el => {
+            const elementTop = el.getBoundingClientRect().top;
+            const windowHeight = window.innerHeight;
+
+            if (elementTop < windowHeight - 100) {
+                el.classList.add('active');
+            }
+        });
+    }
+
+    // Initialize
+    window.addEventListener('DOMContentLoaded', revealOnScroll);
+    window.addEventListener('scroll', revealOnScroll);
+</script>
+
+</body>
+</html>

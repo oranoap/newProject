@@ -1,0 +1,790 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Frontline | Insurance Built for Healthcare Workers</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ═══════════════════════════ NAV ═══════════════════════════ -->
+  <nav class="nav" id="navbar">
+    <div class="nav__inner">
+      <a href="#" class="nav__logo">
+        <span class="logo-icon">+</span>Frontline
+      </a>
+      <ul class="nav__links">
+        <li><a href="#how-it-works">How It Works</a></li>
+        <li><a href="#coverage">Coverage</a></li>
+        <li><a href="#risk">Risk Management</a></li>
+        <li><a href="#board">Our Board</a></li>
+        <li><a href="#carriers">Carriers</a></li>
+      </ul>
+      <div class="nav__cta">
+        <a href="#" class="btn btn--ghost">Sign In</a>
+        <a href="#quote" class="btn btn--primary">Get a Quote</a>
+      </div>
+      <button class="nav__hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ═══════════════════════════ HERO ═══════════════════════════ -->
+  <section class="hero">
+    <div class="hero__bg-shapes">
+      <div class="shape shape--1"></div>
+      <div class="shape shape--2"></div>
+      <div class="shape shape--3"></div>
+    </div>
+    <div class="container">
+      <div class="hero__content">
+        <div class="hero__badge">
+          <span class="badge-dot"></span>
+          Built for &amp; governed by healthcare workers
+        </div>
+        <h1 class="hero__headline">
+          You protect others.<br />
+          <span class="gradient-text">We protect you.</span>
+        </h1>
+        <p class="hero__sub">
+          Frontline is the insurance platform designed exclusively for healthcare workers —
+          powered by AI quotes, guided by a clinician board, and built to have your back.
+        </p>
+        <div class="hero__actions">
+          <a href="#quote" class="btn btn--hero">Get My Free Quote</a>
+          <a href="#how-it-works" class="btn btn--outline-hero">See How It Works</a>
+        </div>
+        <div class="hero__trust">
+          <div class="trust-item">
+            <strong>50,000+</strong>
+            <span>Healthcare workers covered</span>
+          </div>
+          <div class="trust-divider"></div>
+          <div class="trust-item">
+            <strong>2 min</strong>
+            <span>Average quote time</span>
+          </div>
+          <div class="trust-divider"></div>
+          <div class="trust-item">
+            <strong>Top 10</strong>
+            <span>Carriers compared instantly</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero__visual">
+        <div class="phone-mockup">
+          <div class="phone-screen">
+            <div class="phone-header">
+              <span class="phone-logo">+</span>
+              <span>Frontline</span>
+            </div>
+            <div class="quote-card animate-in">
+              <p class="quote-card__label">Your best match</p>
+              <h3 class="quote-card__carrier">BlueCross Shield Pro</h3>
+              <div class="quote-card__price">
+                <span class="price-amt">$184</span>
+                <span class="price-per">/mo</span>
+              </div>
+              <div class="quote-card__tags">
+                <span class="tag tag--green">Best Value</span>
+                <span class="tag tag--blue">Malpractice Included</span>
+              </div>
+              <div class="quote-card__bar">
+                <div class="bar-fill"></div>
+              </div>
+              <p class="quote-card__detail">Coverage score: 94/100</p>
+            </div>
+            <div class="phone-options">
+              <div class="option-chip active">Recommended</div>
+              <div class="option-chip">3 Other Quotes</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ CARRIER LOGOS ═══════════════════════════ -->
+  <section class="logos-bar">
+    <div class="container">
+      <p class="logos-bar__label">Quotes from top-rated carriers</p>
+      <div class="logos-bar__track">
+        <div class="carrier-logo">BlueCross BlueShield</div>
+        <div class="carrier-logo">Aetna</div>
+        <div class="carrier-logo">UnitedHealth</div>
+        <div class="carrier-logo">Cigna</div>
+        <div class="carrier-logo">Humana</div>
+        <div class="carrier-logo">Kaiser</div>
+        <div class="carrier-logo">Anthem</div>
+        <div class="carrier-logo">MetLife</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ HOW IT WORKS ═══════════════════════════ -->
+  <section class="section" id="how-it-works">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">Simple by design</span>
+        <h2 class="section-title">Insurance in 3 steps,<br />not 3 hours.</h2>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <div class="step__num">01</div>
+          <div class="step__icon">
+            <svg width="32" height="32" viewBox="0 0 32 32" fill="none"><rect x="4" y="6" width="24" height="20" rx="3" stroke="currentColor" stroke-width="2"/><path d="M10 13h12M10 18h8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          </div>
+          <h3 class="step__title">Tell us about yourself</h3>
+          <p class="step__desc">Answer a few questions about your role, specialty, and coverage needs. No jargon, no endless forms — just plain language built for clinicians.</p>
+        </div>
+        <div class="step-arrow">→</div>
+        <div class="step">
+          <div class="step__num">02</div>
+          <div class="step__icon">
+            <svg width="32" height="32" viewBox="0 0 32 32" fill="none"><circle cx="16" cy="16" r="12" stroke="currentColor" stroke-width="2"/><path d="M16 10v6l4 2" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          </div>
+          <h3 class="step__title">We compare instantly</h3>
+          <p class="step__desc">Our AI scans all top carriers and surfaces the best policies ranked by price, coverage depth, and clinician board approval ratings.</p>
+        </div>
+        <div class="step-arrow">→</div>
+        <div class="step">
+          <div class="step__num">03</div>
+          <div class="step__icon">
+            <svg width="32" height="32" viewBox="0 0 32 32" fill="none"><path d="M8 16l5 5 11-11" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <h3 class="step__title">Pick your plan &amp; go</h3>
+          <p class="step__desc">Choose your policy, sign digitally, and get covered — often same day. Manage everything from your Frontline dashboard.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ COVERAGE ═══════════════════════════ -->
+  <section class="section section--alt" id="coverage">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">Coverage built for your role</span>
+        <h2 class="section-title">Every type of coverage,<br />in one place.</h2>
+        <p class="section-sub">Whether you're a nurse, physician, tech, or allied health professional — we have policies designed around your specific risk profile.</p>
+      </div>
+      <div class="coverage-grid">
+        <div class="coverage-card coverage-card--featured">
+          <div class="coverage-card__icon">🏥</div>
+          <h3>Health Insurance</h3>
+          <p>Comprehensive medical, dental, and vision coverage tailored to healthcare professionals who understand what good coverage really looks like.</p>
+          <ul class="coverage-list">
+            <li>Low-deductible plans preferred by clinicians</li>
+            <li>Mental health parity included</li>
+            <li>HSA &amp; FSA compatible</li>
+          </ul>
+          <a href="#quote" class="btn btn--card">Get Health Quotes</a>
+        </div>
+        <div class="coverage-card">
+          <div class="coverage-card__icon">⚖️</div>
+          <h3>Malpractice &amp; Liability</h3>
+          <p>Occurrence and claims-made policies from A-rated carriers. Tail coverage options included.</p>
+          <ul class="coverage-list">
+            <li>MD, RN, NP, PA, tech specialties</li>
+            <li>Per-occurrence &amp; aggregate options</li>
+            <li>Defense cost coverage</li>
+          </ul>
+          <a href="#quote" class="btn btn--card">Get Liability Quotes</a>
+        </div>
+        <div class="coverage-card">
+          <div class="coverage-card__icon">🛡️</div>
+          <h3>Disability Insurance</h3>
+          <p>Own-occupation disability coverage that protects your income if you can't perform the specific duties of your healthcare role.</p>
+          <ul class="coverage-list">
+            <li>Short &amp; long-term options</li>
+            <li>Own-occupation definitions</li>
+            <li>Up to 70% income replacement</li>
+          </ul>
+          <a href="#quote" class="btn btn--card">Get Disability Quotes</a>
+        </div>
+        <div class="coverage-card">
+          <div class="coverage-card__icon">💼</div>
+          <h3>Life Insurance</h3>
+          <p>Term and whole life policies with expedited underwriting for healthy healthcare professionals.</p>
+          <ul class="coverage-list">
+            <li>No medical exam options available</li>
+            <li>10, 20, and 30-year terms</li>
+            <li>Convertible term policies</li>
+          </ul>
+          <a href="#quote" class="btn btn--card">Get Life Quotes</a>
+        </div>
+        <div class="coverage-card">
+          <div class="coverage-card__icon">🏠</div>
+          <h3>Home &amp; Renters</h3>
+          <p>Bundle your home or renters insurance with your health coverage for significant multi-policy discounts.</p>
+          <ul class="coverage-list">
+            <li>Replacement cost coverage</li>
+            <li>Bundle discounts up to 18%</li>
+            <li>Liability protection included</li>
+          </ul>
+          <a href="#quote" class="btn btn--card">Get Home Quotes</a>
+        </div>
+        <div class="coverage-card">
+          <div class="coverage-card__icon">🚗</div>
+          <h3>Auto Insurance</h3>
+          <p>Auto coverage with commuter and on-call driving discounts for healthcare workers on rotating shifts.</p>
+          <ul class="coverage-list">
+            <li>Shift-worker discounts</li>
+            <li>Rideshare add-on available</li>
+            <li>Roadside assistance included</li>
+          </ul>
+          <a href="#quote" class="btn btn--card">Get Auto Quotes</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ QUOTE TOOL ═══════════════════════════ -->
+  <section class="section quote-section" id="quote">
+    <div class="container">
+      <div class="quote-wrapper">
+        <div class="quote-info">
+          <span class="section-eyebrow">Free, no-commitment quote</span>
+          <h2 class="section-title">See your rates<br />in 2 minutes.</h2>
+          <p>No spam. No pushy agents. Just transparent pricing from the carriers our clinician board recommends most.</p>
+          <div class="quote-features">
+            <div class="qf-item">
+              <span class="qf-check">✓</span>
+              Compare up to 10 carriers at once
+            </div>
+            <div class="qf-item">
+              <span class="qf-check">✓</span>
+              Clinician board-approved recommendations
+            </div>
+            <div class="qf-item">
+              <span class="qf-check">✓</span>
+              No credit check, no spam calls
+            </div>
+            <div class="qf-item">
+              <span class="qf-check">✓</span>
+              Secure, HIPAA-compliant form
+            </div>
+          </div>
+        </div>
+        <div class="quote-form-box">
+          <div class="quote-form__header">
+            <div class="qf-step-indicator">
+              <div class="qf-step active" data-step="1">1</div>
+              <div class="qf-step-line"></div>
+              <div class="qf-step" data-step="2">2</div>
+              <div class="qf-step-line"></div>
+              <div class="qf-step" data-step="3">3</div>
+            </div>
+            <p class="qf-step-label" id="stepLabel">Step 1 of 3: Your Role</p>
+          </div>
+
+          <!-- Step 1 -->
+          <div class="form-step active" id="step1">
+            <div class="form-group">
+              <label>What best describes your role?</label>
+              <div class="role-chips" id="roleChips">
+                <button class="role-chip" data-role="Registered Nurse (RN)">Registered Nurse (RN)</button>
+                <button class="role-chip" data-role="Physician / MD">Physician / MD</button>
+                <button class="role-chip" data-role="Nurse Practitioner (NP)">Nurse Practitioner (NP)</button>
+                <button class="role-chip" data-role="Physician Assistant (PA)">Physician Assistant (PA)</button>
+                <button class="role-chip" data-role="Medical Technologist">Medical Technologist</button>
+                <button class="role-chip" data-role="Allied Health">Allied Health</button>
+                <button class="role-chip" data-role="Therapist / PT / OT">Therapist / PT / OT</button>
+                <button class="role-chip" data-role="Other Healthcare">Other Healthcare</button>
+              </div>
+            </div>
+            <div class="form-group">
+              <label>What type of coverage are you looking for?</label>
+              <div class="coverage-chips" id="coverageChips">
+                <button class="role-chip" data-cov="Health">Health</button>
+                <button class="role-chip" data-cov="Malpractice">Malpractice</button>
+                <button class="role-chip" data-cov="Disability">Disability</button>
+                <button class="role-chip" data-cov="Life">Life</button>
+                <button class="role-chip" data-cov="Home / Renters">Home / Renters</button>
+                <button class="role-chip" data-cov="Auto">Auto</button>
+              </div>
+            </div>
+            <button class="btn btn--primary btn--full" id="step1Next">Continue →</button>
+          </div>
+
+          <!-- Step 2 -->
+          <div class="form-step" id="step2">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="firstName">First Name</label>
+                <input type="text" id="firstName" placeholder="Jane" />
+              </div>
+              <div class="form-group">
+                <label for="lastName">Last Name</label>
+                <input type="text" id="lastName" placeholder="Smith" />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="email">Work or Personal Email</label>
+              <input type="email" id="email" placeholder="jane@hospital.com" />
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="zipCode">ZIP Code</label>
+                <input type="text" id="zipCode" placeholder="90210" maxlength="5" />
+              </div>
+              <div class="form-group">
+                <label for="age">Age</label>
+                <input type="number" id="age" placeholder="34" min="18" max="80" />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="employer">Current Employer (optional)</label>
+              <input type="text" id="employer" placeholder="City General Hospital" />
+            </div>
+            <div class="form-nav">
+              <button class="btn btn--ghost" id="step2Back">← Back</button>
+              <button class="btn btn--primary" id="step2Next">Continue →</button>
+            </div>
+          </div>
+
+          <!-- Step 3 -->
+          <div class="form-step" id="step3">
+            <div class="form-group">
+              <label>Household size (for health plans)</label>
+              <select id="householdSize">
+                <option value="">Select...</option>
+                <option>Just me</option>
+                <option>Me + partner</option>
+                <option>Me + child(ren)</option>
+                <option>Family (3+)</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>Annual household income (approx.)</label>
+              <select id="income">
+                <option value="">Select range...</option>
+                <option>Under $50,000</option>
+                <option>$50,000 – $80,000</option>
+                <option>$80,000 – $120,000</option>
+                <option>$120,000 – $200,000</option>
+                <option>$200,000+</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>Current insurance situation</label>
+              <select id="currentInsurance">
+                <option value="">Select...</option>
+                <option>Uninsured / looking for coverage</option>
+                <option>Have employer coverage, want better options</option>
+                <option>Have coverage, looking to add supplemental</option>
+                <option>Just exploring options</option>
+              </select>
+            </div>
+            <div class="form-group form-group--checkbox">
+              <input type="checkbox" id="consent" />
+              <label for="consent">I agree to receive quotes and educational information from Frontline. No spam, ever.</label>
+            </div>
+            <div class="form-nav">
+              <button class="btn btn--ghost" id="step3Back">← Back</button>
+              <button class="btn btn--primary btn--full" id="submitQuote">See My Quotes →</button>
+            </div>
+          </div>
+
+          <!-- Result state -->
+          <div class="form-step" id="stepResult">
+            <div class="result-animation">
+              <div class="result-icon">✓</div>
+              <h3>Quotes are ready!</h3>
+              <p>We found <strong id="quoteCount">8</strong> personalized quotes for you. A Frontline advisor — a real healthcare worker — will follow up within one business day.</p>
+              <div class="result-quotes">
+                <div class="rq-item">
+                  <span class="rq-carrier">BlueCross Shield Pro</span>
+                  <span class="rq-price">$184/mo</span>
+                  <span class="tag tag--green">Best Match</span>
+                </div>
+                <div class="rq-item">
+                  <span class="rq-carrier">Aetna HealthPlus</span>
+                  <span class="rq-price">$198/mo</span>
+                  <span class="tag tag--blue">Board Approved</span>
+                </div>
+                <div class="rq-item">
+                  <span class="rq-carrier">Cigna Care 360</span>
+                  <span class="rq-price">$211/mo</span>
+                  <span class="tag">+5 more</span>
+                </div>
+              </div>
+              <a href="#" class="btn btn--primary btn--full" style="margin-top: 1rem;">View Full Quote Dashboard</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ RISK MANAGEMENT ═══════════════════════════ -->
+  <section class="section section--alt" id="risk">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">Risk Management Center</span>
+        <h2 class="section-title">Know your risks.<br />Stay ahead of them.</h2>
+        <p class="section-sub">Healthcare workers face unique professional and personal risks. Frontline's Risk Management Center gives you the tools to understand, reduce, and insure against all of them.</p>
+      </div>
+      <div class="risk-grid">
+        <div class="risk-card risk-card--large">
+          <div class="risk-card__header">
+            <span class="risk-icon">📊</span>
+            <div>
+              <h3>Your Personal Risk Profile</h3>
+              <p>Understand your exposure based on your specialty, practice setting, and state</p>
+            </div>
+          </div>
+          <div class="risk-meter">
+            <div class="rm-item">
+              <span class="rm-label">Malpractice Exposure</span>
+              <div class="rm-bar"><div class="rm-fill rm-fill--med" style="width:62%"></div></div>
+              <span class="rm-val">Moderate</span>
+            </div>
+            <div class="rm-item">
+              <span class="rm-label">Occupational Injury Risk</span>
+              <div class="rm-bar"><div class="rm-fill rm-fill--high" style="width:78%"></div></div>
+              <span class="rm-val">High</span>
+            </div>
+            <div class="rm-item">
+              <span class="rm-label">Burnout / Disability Risk</span>
+              <div class="rm-bar"><div class="rm-fill rm-fill--high" style="width:71%"></div></div>
+              <span class="rm-val">High</span>
+            </div>
+            <div class="rm-item">
+              <span class="rm-label">Income Protection Gap</span>
+              <div class="rm-bar"><div class="rm-fill rm-fill--low" style="width:35%"></div></div>
+              <span class="rm-val">Low</span>
+            </div>
+          </div>
+          <a href="#quote" class="btn btn--primary" style="margin-top: 1.5rem;">Get Risk-Matched Coverage</a>
+        </div>
+        <div class="risk-tools">
+          <div class="risk-tool-card">
+            <span class="rt-icon">📋</span>
+            <div>
+              <h4>Incident Documentation</h4>
+              <p>Securely log workplace incidents, near-misses, and exposures that may trigger a claim later.</p>
+            </div>
+          </div>
+          <div class="risk-tool-card">
+            <span class="rt-icon">🧠</span>
+            <div>
+              <h4>Burnout &amp; Mental Health Resources</h4>
+              <p>Access peer-reviewed tools and EAP resources. Coverage for mental health is built into every Frontline plan.</p>
+            </div>
+          </div>
+          <div class="risk-tool-card">
+            <span class="rt-icon">📚</span>
+            <div>
+              <h4>Compliance &amp; Licensing</h4>
+              <p>Track license renewal deadlines, CME requirements, and stay compliant — all in one dashboard.</p>
+            </div>
+          </div>
+          <div class="risk-tool-card">
+            <span class="rt-icon">⚡</span>
+            <div>
+              <h4>Claims Fast-Track</h4>
+              <p>If you ever need to file, our dedicated healthcare worker claims team moves 3x faster than standard carriers.</p>
+            </div>
+          </div>
+          <div class="risk-tool-card">
+            <span class="rt-icon">🔒</span>
+            <div>
+              <h4>Needle Stick &amp; Exposure Protocol</h4>
+              <p>Immediate guidance and coverage triggered the moment an occupational exposure occurs.</p>
+            </div>
+          </div>
+          <div class="risk-tool-card">
+            <span class="rt-icon">📞</span>
+            <div>
+              <h4>24/7 Legal Helpline</h4>
+              <p>Free consultations with attorneys who specialize in healthcare professional liability.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ BOARD ═══════════════════════════ -->
+  <section class="section" id="board">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">Clinician-governed</span>
+        <h2 class="section-title">Our board is made of<br />healthcare workers.</h2>
+        <p class="section-sub">Every carrier partnership, every product recommendation, and every policy decision is reviewed and approved by our Advisory Board — a group of active and retired clinicians who have lived these risks firsthand.</p>
+      </div>
+      <div class="board-grid">
+        <div class="board-card">
+          <div class="board-avatar board-avatar--teal">DR</div>
+          <h4>Dr. Dana Reynolds, MD</h4>
+          <span class="board-role">Emergency Medicine · 20 yrs</span>
+          <p>"I spent two decades worrying about malpractice gaps. Frontline is the platform I wished existed."</p>
+        </div>
+        <div class="board-card">
+          <div class="board-avatar board-avatar--coral">MM</div>
+          <h4>Marcus Moore, RN, BSN</h4>
+          <span class="board-role">ICU Nursing · 15 yrs</span>
+          <p>"Nurses are chronically underinsured. This board ensures that changes — policy by policy."</p>
+        </div>
+        <div class="board-card">
+          <div class="board-avatar board-avatar--navy">TP</div>
+          <h4>Dr. Tanya Park, NP</h4>
+          <span class="board-role">Primary Care NP · 12 yrs</span>
+          <p>"We review every carrier on clinical grounds, not just premium. That's the difference."</p>
+        </div>
+        <div class="board-card">
+          <div class="board-avatar board-avatar--teal">JW</div>
+          <h4>James Webb, PA-C</h4>
+          <span class="board-role">Surgery · 18 yrs</span>
+          <p>"PAs face unique liability gaps. I'm here to make sure our community doesn't fall through the cracks."</p>
+        </div>
+        <div class="board-card">
+          <div class="board-avatar board-avatar--coral">SO</div>
+          <h4>Sofia Ortega, PT, DPT</h4>
+          <span class="board-role">Physical Therapy · 10 yrs</span>
+          <p>"Allied health professionals deserve the same quality coverage as physicians. Full stop."</p>
+        </div>
+        <div class="board-card board-card--join">
+          <div class="board-avatar board-avatar--outline">?</div>
+          <h4>Could be you</h4>
+          <span class="board-role">Healthcare Professional</span>
+          <p>We're actively expanding our Advisory Board. Shape the future of healthcare worker insurance.</p>
+          <a href="#" class="btn btn--ghost-small">Apply to the Board →</a>
+        </div>
+      </div>
+      <div class="board-pledge">
+        <div class="board-pledge__inner">
+          <h3>The Frontline Board Pledge</h3>
+          <p>Our board commits to reviewing all carrier partnerships annually, voting to remove any carrier that fails to meet our clinical care standards, and publishing our recommendations publicly — so you always know why we recommend what we recommend.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ CARRIERS ═══════════════════════════ -->
+  <section class="section section--alt" id="carriers">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">Our carrier network</span>
+        <h2 class="section-title">Only the best make<br />our approved list.</h2>
+        <p class="section-sub">We don't take kickbacks. Carriers earn their spot on our platform by scoring well on our clinician board's rating criteria: claims speed, coverage depth, customer service, and price transparency.</p>
+      </div>
+      <div class="carriers-grid">
+        <div class="carrier-card">
+          <div class="carrier-card__logo">BCBS</div>
+          <h4>BlueCross BlueShield</h4>
+          <div class="carrier-rating">
+            <div class="stars">★★★★★</div>
+            <span>4.9 Board Rating</span>
+          </div>
+          <div class="carrier-tags">
+            <span class="tag tag--green">Health</span>
+            <span class="tag tag--blue">Disability</span>
+            <span class="tag">Life</span>
+          </div>
+        </div>
+        <div class="carrier-card">
+          <div class="carrier-card__logo">AET</div>
+          <h4>Aetna</h4>
+          <div class="carrier-rating">
+            <div class="stars">★★★★☆</div>
+            <span>4.7 Board Rating</span>
+          </div>
+          <div class="carrier-tags">
+            <span class="tag tag--green">Health</span>
+            <span class="tag">Life</span>
+            <span class="tag tag--blue">Malpractice</span>
+          </div>
+        </div>
+        <div class="carrier-card">
+          <div class="carrier-card__logo">UHC</div>
+          <h4>UnitedHealth</h4>
+          <div class="carrier-rating">
+            <div class="stars">★★★★☆</div>
+            <span>4.6 Board Rating</span>
+          </div>
+          <div class="carrier-tags">
+            <span class="tag tag--green">Health</span>
+            <span class="tag tag--blue">Disability</span>
+          </div>
+        </div>
+        <div class="carrier-card">
+          <div class="carrier-card__logo">CGN</div>
+          <h4>Cigna</h4>
+          <div class="carrier-rating">
+            <div class="stars">★★★★★</div>
+            <span>4.8 Board Rating</span>
+          </div>
+          <div class="carrier-tags">
+            <span class="tag tag--green">Health</span>
+            <span class="tag">Mental Health</span>
+          </div>
+        </div>
+        <div class="carrier-card">
+          <div class="carrier-card__logo">HUM</div>
+          <h4>Humana</h4>
+          <div class="carrier-rating">
+            <div class="stars">★★★★☆</div>
+            <span>4.5 Board Rating</span>
+          </div>
+          <div class="carrier-tags">
+            <span class="tag tag--green">Health</span>
+            <span class="tag">Medicare Supp.</span>
+          </div>
+        </div>
+        <div class="carrier-card">
+          <div class="carrier-card__logo">MET</div>
+          <h4>MetLife</h4>
+          <div class="carrier-rating">
+            <div class="stars">★★★★★</div>
+            <span>4.9 Board Rating</span>
+          </div>
+          <div class="carrier-tags">
+            <span class="tag">Life</span>
+            <span class="tag tag--blue">Disability</span>
+          </div>
+        </div>
+      </div>
+      <div class="carrier-note">
+        <span>★</span> Board ratings updated quarterly. Last review: Q1 2026.
+        <a href="#">View full carrier methodology →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ TESTIMONIALS ═══════════════════════════ -->
+  <section class="section" id="testimonials">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">From healthcare workers, for healthcare workers</span>
+        <h2 class="section-title">Real people.<br />Real coverage.</h2>
+      </div>
+      <div class="testimonials-grid">
+        <div class="testimonial-card">
+          <div class="testimonial-stars">★★★★★</div>
+          <p>"I finally found malpractice coverage that actually covers what I do as a traveling NP. Took me 8 minutes to get 6 quotes. Game changer."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar av--1">KL</div>
+            <div>
+              <strong>Kristen L.</strong>
+              <span>Travel NP, 3 states</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card testimonial-card--featured">
+          <div class="testimonial-stars">★★★★★</div>
+          <p>"The risk management tools alone are worth it. I logged a needle-stick incident and their team walked me through every step. The coverage kicked in immediately."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar av--2">RJ</div>
+            <div>
+              <strong>Raymond J.</strong>
+              <span>ICU RN, 11 years</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-stars">★★★★★</div>
+          <p>"I saved $340/month switching from my hospital's group plan to a Frontline-recommended individual plan. Better coverage, lower cost. Wish I'd done it sooner."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar av--3">AC</div>
+            <div>
+              <strong>Alejandra C.</strong>
+              <span>Radiologic Technologist</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ FINAL CTA ═══════════════════════════ -->
+  <section class="cta-section">
+    <div class="container">
+      <div class="cta-inner">
+        <div class="cta-badge">No commitment. No spam. Just quotes.</div>
+        <h2>You show up for your patients.<br />We show up for you.</h2>
+        <p>Join 50,000+ healthcare workers who found better coverage through Frontline.</p>
+        <div class="cta-actions">
+          <a href="#quote" class="btn btn--cta-white">Get My Free Quotes →</a>
+          <a href="#how-it-works" class="btn btn--cta-outline">Learn More</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ FOOTER ═══════════════════════════ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <a href="#" class="nav__logo">
+            <span class="logo-icon">+</span>Frontline
+          </a>
+          <p>Insurance built for the people who keep us alive. Clinician-governed. Transparent. Fair.</p>
+          <div class="footer__social">
+            <a href="#" aria-label="LinkedIn">in</a>
+            <a href="#" aria-label="Twitter">𝕏</a>
+            <a href="#" aria-label="Instagram">◻</a>
+          </div>
+        </div>
+        <div class="footer__col">
+          <h5>Coverage</h5>
+          <ul>
+            <li><a href="#">Health Insurance</a></li>
+            <li><a href="#">Malpractice</a></li>
+            <li><a href="#">Disability</a></li>
+            <li><a href="#">Life Insurance</a></li>
+            <li><a href="#">Home &amp; Renters</a></li>
+            <li><a href="#">Auto</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h5>Platform</h5>
+          <ul>
+            <li><a href="#">How It Works</a></li>
+            <li><a href="#">Risk Management</a></li>
+            <li><a href="#">Carrier Network</a></li>
+            <li><a href="#">Board of Directors</a></li>
+            <li><a href="#">Pricing</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h5>For Workers</h5>
+          <ul>
+            <li><a href="#">Nurses</a></li>
+            <li><a href="#">Physicians</a></li>
+            <li><a href="#">Nurse Practitioners</a></li>
+            <li><a href="#">Allied Health</a></li>
+            <li><a href="#">Travel Healthcare</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h5>Company</h5>
+          <ul>
+            <li><a href="#">About Us</a></li>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">Careers</a></li>
+            <li><a href="#">Press</a></li>
+            <li><a href="#">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>&copy; 2026 Frontline Insurance, Inc. All rights reserved. Frontline is a licensed insurance marketplace.</p>
+        <div class="footer__legal">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Licenses</a>
+          <a href="#">Accessibility</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
